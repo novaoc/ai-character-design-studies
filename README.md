@@ -1,4 +1,4 @@
-# Avatar Design Studies
+# AI Character Design Studies
 
 This project studies AI-assisted character design, from visual development and consistent reference sheets to animation experiments. Lyra is the principal case study. This is a collection of original artwork, Japanese-style production settei, art-direction decisions, and reusable guidance for character-design agents. It is not a distribution of production rigs or executable applications.
 

@@ -9,7 +9,7 @@ The original written educational documentation, general design methodology, revi
 - License: https://creativecommons.org/licenses/by/4.0/
 - Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
-You may share and adapt this licensed documentation, including for commercial use, with appropriate attribution, a link to the license, and an indication of changes. Suggested attribution: "Avatar Design Studies, Aregus (CC BY 4.0 for original written methodology)."
+You may share and adapt this licensed documentation, including for commercial use, with appropriate attribution, a link to the license, and an indication of changes. Suggested attribution: "AI Character Design Studies, Aregus (CC BY 4.0 for original written methodology)."
 
 ## Character designs and visual assets — rights reserved
 
