@@ -1,0 +1,903 @@
+[
+  {
+    "id": "wing_lower_right",
+    "file": "PNG/01_wing_lower_right.png",
+    "tags": [
+      "wings",
+      "right"
+    ],
+    "group": "Wings",
+    "visible": true,
+    "bounds": [
+      52,
+      759,
+      411,
+      1532
+    ]
+  },
+  {
+    "id": "wing_lower_left",
+    "file": "PNG/02_wing_lower_left.png",
+    "tags": [
+      "wings",
+      "left"
+    ],
+    "group": "Wings",
+    "visible": true,
+    "bounds": [
+      533,
+      759,
+      892,
+      1532
+    ]
+  },
+  {
+    "id": "wing_upper_right",
+    "file": "PNG/03_wing_upper_right.png",
+    "tags": [
+      "wings",
+      "right"
+    ],
+    "group": "Wings",
+    "visible": true,
+    "bounds": [
+      52,
+      660,
+      411,
+      1433
+    ]
+  },
+  {
+    "id": "wing_upper_left",
+    "file": "PNG/04_wing_upper_left.png",
+    "tags": [
+      "wings",
+      "left"
+    ],
+    "group": "Wings",
+    "visible": true,
+    "bounds": [
+      533,
+      660,
+      892,
+      1433
+    ]
+  },
+  {
+    "id": "jacket_back_panel",
+    "file": "PNG/05_jacket_back_panel.png",
+    "tags": [
+      "top"
+    ],
+    "group": "Wings",
+    "visible": true,
+    "bounds": [
+      339,
+      570,
+      611,
+      792
+    ]
+  },
+  {
+    "id": "rim_right",
+    "file": "PNG/06_rim_right.png",
+    "tags": [
+      "foot",
+      "right"
+    ],
+    "group": "Legs",
+    "visible": true,
+    "bounds": [
+      393,
+      1406,
+      464,
+      1442
+    ]
+  },
+  {
+    "id": "leg_right",
+    "file": "PNG/07_leg_right.png",
+    "tags": [
+      "leg",
+      "right"
+    ],
+    "group": "Legs",
+    "visible": true,
+    "bounds": [
+      339,
+      828,
+      469,
+      1450
+    ]
+  },
+  {
+    "id": "boot_right",
+    "file": "PNG/08_boot_right.png",
+    "tags": [
+      "foot",
+      "right"
+    ],
+    "group": "Legs",
+    "visible": true,
+    "bounds": [
+      383,
+      1408,
+      473,
+      1616
+    ]
+  },
+  {
+    "id": "rim_left",
+    "file": "PNG/09_rim_left.png",
+    "tags": [
+      "foot",
+      "left"
+    ],
+    "group": "Legs",
+    "visible": true,
+    "bounds": [
+      482,
+      1406,
+      553,
+      1442
+    ]
+  },
+  {
+    "id": "leg_left",
+    "file": "PNG/10_leg_left.png",
+    "tags": [
+      "leg",
+      "left"
+    ],
+    "group": "Legs",
+    "visible": true,
+    "bounds": [
+      477,
+      831,
+      607,
+      1450
+    ]
+  },
+  {
+    "id": "boot_left",
+    "file": "PNG/11_boot_left.png",
+    "tags": [
+      "foot",
+      "left"
+    ],
+    "group": "Legs",
+    "visible": true,
+    "bounds": [
+      473,
+      1408,
+      565,
+      1616
+    ]
+  },
+  {
+    "id": "pleated_skirt",
+    "file": "PNG/12_pleated_skirt.png",
+    "tags": [
+      "bottom"
+    ],
+    "group": "Body",
+    "visible": true,
+    "bounds": [
+      308,
+      640,
+      643,
+      930
+    ]
+  },
+  {
+    "id": "bob_rear",
+    "file": "PNG/13_bob_rear.png",
+    "tags": [
+      "hair",
+      "back"
+    ],
+    "group": "Hair back",
+    "visible": true,
+    "bounds": [
+      332,
+      150,
+      615,
+      391
+    ]
+  },
+  {
+    "id": "hooded_jacket",
+    "file": "PNG/14_hooded_jacket.png",
+    "tags": [
+      "top"
+    ],
+    "group": "Body",
+    "visible": true,
+    "bounds": [
+      322,
+      381,
+      625,
+      693
+    ]
+  },
+  {
+    "id": "neck",
+    "file": "PNG/15_neck.png",
+    "tags": [
+      "neck"
+    ],
+    "group": "Body",
+    "visible": true,
+    "bounds": [
+      447,
+      332,
+      503,
+      406
+    ]
+  },
+  {
+    "id": "rib_collar",
+    "file": "PNG/16_rib_collar.png",
+    "tags": [
+      "neck",
+      "accessory"
+    ],
+    "group": "Body",
+    "visible": true,
+    "bounds": [
+      428,
+      384,
+      525,
+      440
+    ]
+  },
+  {
+    "id": "waist_right",
+    "file": "PNG/17_waist_right.png",
+    "tags": [
+      "bottom",
+      "right"
+    ],
+    "group": "Waist",
+    "visible": true,
+    "bounds": [
+      334,
+      639,
+      479,
+      777
+    ]
+  },
+  {
+    "id": "waist_left",
+    "file": "PNG/18_waist_left.png",
+    "tags": [
+      "bottom",
+      "left"
+    ],
+    "group": "Waist",
+    "visible": true,
+    "bounds": [
+      396,
+      638,
+      614,
+      790
+    ]
+  },
+  {
+    "id": "hand_right",
+    "file": "PNG/19_hand_right.png",
+    "tags": [
+      "arm",
+      "right"
+    ],
+    "group": "Arms",
+    "visible": true,
+    "bounds": [
+      276,
+      799,
+      329,
+      938
+    ]
+  },
+  {
+    "id": "sleeve_right",
+    "file": "PNG/20_sleeve_right.png",
+    "tags": [
+      "arm",
+      "right"
+    ],
+    "group": "Arms",
+    "visible": true,
+    "bounds": [
+      250,
+      501,
+      393,
+      821
+    ]
+  },
+  {
+    "id": "hand_left",
+    "file": "PNG/21_hand_left.png",
+    "tags": [
+      "arm",
+      "left"
+    ],
+    "group": "Arms",
+    "visible": true,
+    "bounds": [
+      620,
+      799,
+      671,
+      938
+    ]
+  },
+  {
+    "id": "sleeve_left",
+    "file": "PNG/22_sleeve_left.png",
+    "tags": [
+      "arm",
+      "left"
+    ],
+    "group": "Arms",
+    "visible": true,
+    "bounds": [
+      556,
+      501,
+      697,
+      821
+    ]
+  },
+  {
+    "id": "ear_right",
+    "file": "PNG/23_ear_right.png",
+    "tags": [
+      "ear",
+      "right"
+    ],
+    "group": "Head",
+    "visible": true,
+    "bounds": [
+      387,
+      295,
+      412,
+      337
+    ]
+  },
+  {
+    "id": "ear_left",
+    "file": "PNG/24_ear_left.png",
+    "tags": [
+      "ear",
+      "left"
+    ],
+    "group": "Head",
+    "visible": true,
+    "bounds": [
+      538,
+      293,
+      565,
+      338
+    ]
+  },
+  {
+    "id": "face",
+    "file": "PNG/25_face.png",
+    "tags": [
+      "face"
+    ],
+    "group": "Head",
+    "visible": true,
+    "bounds": [
+      393,
+      181,
+      557,
+      383
+    ]
+  },
+  {
+    "id": "nose",
+    "file": "PNG/26_nose.png",
+    "tags": [
+      "nose"
+    ],
+    "group": "Head",
+    "visible": true,
+    "bounds": [
+      474,
+      330,
+      477,
+      335
+    ]
+  },
+  {
+    "id": "mouth_rest",
+    "file": "PNG/27_mouth_rest.png",
+    "tags": [
+      "mouth",
+      "closed"
+    ],
+    "group": "Mouth",
+    "visible": true,
+    "bounds": [
+      462,
+      347,
+      489,
+      353
+    ]
+  },
+  {
+    "id": "mouth_cavity",
+    "file": "PNG/28_mouth_cavity.png",
+    "tags": [
+      "mouth",
+      "open"
+    ],
+    "group": "Speaking",
+    "visible": false,
+    "bounds": [
+      459,
+      347,
+      491,
+      364
+    ]
+  },
+  {
+    "id": "mouth_teeth",
+    "file": "PNG/29_mouth_teeth.png",
+    "tags": [
+      "teeth",
+      "upper"
+    ],
+    "group": "Speaking",
+    "visible": false,
+    "bounds": [
+      461,
+      347,
+      489,
+      356
+    ]
+  },
+  {
+    "id": "mouth_tongue",
+    "file": "PNG/30_mouth_tongue.png",
+    "tags": [
+      "tongue"
+    ],
+    "group": "Speaking",
+    "visible": false,
+    "bounds": [
+      465,
+      353,
+      485,
+      363
+    ]
+  },
+  {
+    "id": "mouth_lower",
+    "file": "PNG/31_mouth_lower.png",
+    "tags": [
+      "mouth",
+      "lowerline"
+    ],
+    "group": "Speaking",
+    "visible": false,
+    "bounds": [
+      459,
+      347,
+      491,
+      364
+    ]
+  },
+  {
+    "id": "mouth_upper",
+    "file": "PNG/32_mouth_upper.png",
+    "tags": [
+      "mouth",
+      "upperline"
+    ],
+    "group": "Speaking",
+    "visible": false,
+    "bounds": [
+      459,
+      346,
+      491,
+      354
+    ]
+  },
+  {
+    "id": "vowel_a",
+    "file": "PNG/33_vowel_a.png",
+    "tags": [
+      "object"
+    ],
+    "group": "Vowel studies",
+    "visible": false,
+    "bounds": [
+      459,
+      346,
+      491,
+      365
+    ]
+  },
+  {
+    "id": "vowel_i",
+    "file": "PNG/34_vowel_i.png",
+    "tags": [
+      "object"
+    ],
+    "group": "Vowel studies",
+    "visible": false,
+    "bounds": [
+      458,
+      346,
+      492,
+      357
+    ]
+  },
+  {
+    "id": "vowel_u",
+    "file": "PNG/35_vowel_u.png",
+    "tags": [
+      "object"
+    ],
+    "group": "Vowel studies",
+    "visible": false,
+    "bounds": [
+      466,
+      347,
+      484,
+      360
+    ]
+  },
+  {
+    "id": "vowel_e",
+    "file": "PNG/36_vowel_e.png",
+    "tags": [
+      "object"
+    ],
+    "group": "Vowel studies",
+    "visible": false,
+    "bounds": [
+      459,
+      346,
+      491,
+      360
+    ]
+  },
+  {
+    "id": "vowel_o",
+    "file": "PNG/37_vowel_o.png",
+    "tags": [
+      "object"
+    ],
+    "group": "Vowel studies",
+    "visible": false,
+    "bounds": [
+      464,
+      347,
+      486,
+      364
+    ]
+  },
+  {
+    "id": "cheek",
+    "file": "PNG/38_cheek.png",
+    "tags": [
+      "face",
+      "detail"
+    ],
+    "group": "Expression",
+    "visible": false,
+    "bounds": [
+      404,
+      307,
+      547,
+      343
+    ]
+  },
+  {
+    "id": "sclera_right",
+    "file": "PNG/39_sclera_right.png",
+    "tags": [
+      "eye",
+      "white",
+      "right"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      416,
+      300,
+      457,
+      315
+    ]
+  },
+  {
+    "id": "iris_right",
+    "file": "PNG/40_iris_right.png",
+    "tags": [
+      "eye",
+      "iris",
+      "right"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      429,
+      294,
+      453,
+      318
+    ]
+  },
+  {
+    "id": "sclera_left",
+    "file": "PNG/41_sclera_left.png",
+    "tags": [
+      "eye",
+      "white",
+      "left"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      493,
+      300,
+      534,
+      315
+    ]
+  },
+  {
+    "id": "iris_left",
+    "file": "PNG/42_iris_left.png",
+    "tags": [
+      "eye",
+      "iris",
+      "left"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      498,
+      294,
+      522,
+      318
+    ]
+  },
+  {
+    "id": "lash_lower_right",
+    "file": "PNG/43_lash_lower_right.png",
+    "tags": [
+      "eye",
+      "lash",
+      "lower",
+      "right"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      421,
+      309,
+      452,
+      316
+    ]
+  },
+  {
+    "id": "lash_lower_left",
+    "file": "PNG/44_lash_lower_left.png",
+    "tags": [
+      "eye",
+      "lash",
+      "lower",
+      "left"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      498,
+      309,
+      529,
+      316
+    ]
+  },
+  {
+    "id": "crease_right",
+    "file": "PNG/45_crease_right.png",
+    "tags": [
+      "eye",
+      "lash",
+      "lid",
+      "right"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      420,
+      290,
+      457,
+      298
+    ]
+  },
+  {
+    "id": "crease_left",
+    "file": "PNG/46_crease_left.png",
+    "tags": [
+      "eye",
+      "lash",
+      "lid",
+      "left"
+    ],
+    "group": "Eyes",
+    "visible": true,
+    "bounds": [
+      493,
+      290,
+      530,
+      298
+    ]
+  },
+  {
+    "id": "fringe",
+    "file": "PNG/47_fringe.png",
+    "tags": [
+      "hair",
+      "front"
+    ],
+    "group": "Fringe",
+    "visible": true,
+    "bounds": [
+      372,
+      163,
+      568,
+      299
+    ]
+  },
+  {
+    "id": "sidelock_right",
+    "file": "PNG/48_sidelock_right.png",
+    "tags": [
+      "hair",
+      "front",
+      "right"
+    ],
+    "group": "Fringe",
+    "visible": true,
+    "bounds": [
+      393,
+      197,
+      442,
+      405
+    ]
+  },
+  {
+    "id": "sidelock_left",
+    "file": "PNG/49_sidelock_left.png",
+    "tags": [
+      "hair",
+      "front",
+      "left"
+    ],
+    "group": "Fringe",
+    "visible": true,
+    "bounds": [
+      508,
+      197,
+      557,
+      405
+    ]
+  },
+  {
+    "id": "lash_upper_right",
+    "file": "PNG/50_lash_upper_right.png",
+    "tags": [
+      "eye",
+      "lash",
+      "right"
+    ],
+    "group": "Lashes",
+    "visible": true,
+    "bounds": [
+      403,
+      295,
+      460,
+      312
+    ]
+  },
+  {
+    "id": "brow_right",
+    "file": "PNG/51_brow_right.png",
+    "tags": [
+      "brow",
+      "right"
+    ],
+    "group": "Lashes",
+    "visible": true,
+    "bounds": [
+      413,
+      273,
+      458,
+      284
+    ]
+  },
+  {
+    "id": "blink_right",
+    "file": "PNG/52_blink_right.png",
+    "tags": [
+      "eye",
+      "closed",
+      "right"
+    ],
+    "group": "Lashes",
+    "visible": false,
+    "bounds": [
+      405,
+      301,
+      458,
+      314
+    ]
+  },
+  {
+    "id": "lash_upper_left",
+    "file": "PNG/53_lash_upper_left.png",
+    "tags": [
+      "eye",
+      "lash",
+      "left"
+    ],
+    "group": "Lashes",
+    "visible": true,
+    "bounds": [
+      490,
+      295,
+      547,
+      312
+    ]
+  },
+  {
+    "id": "brow_left",
+    "file": "PNG/54_brow_left.png",
+    "tags": [
+      "brow",
+      "left"
+    ],
+    "group": "Lashes",
+    "visible": true,
+    "bounds": [
+      492,
+      273,
+      537,
+      284
+    ]
+  },
+  {
+    "id": "blink_left",
+    "file": "PNG/55_blink_left.png",
+    "tags": [
+      "eye",
+      "closed",
+      "left"
+    ],
+    "group": "Lashes",
+    "visible": false,
+    "bounds": [
+      492,
+      301,
+      545,
+      314
+    ]
+  },
+  {
+    "id": "feather_pin",
+    "file": "PNG/56_feather_pin.png",
+    "tags": [
+      "headwear"
+    ],
+    "group": "Pin",
+    "visible": true,
+    "bounds": [
+      538,
+      144,
+      617,
+      272
+    ]
+  }
+]

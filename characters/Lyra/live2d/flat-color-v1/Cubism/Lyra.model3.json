@@ -1,0 +1,93 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "Lyra.moc3",
+		"Textures": [
+			"Lyra.4096/texture_00.png"
+		],
+		"Physics": "Lyra.physics3.json",
+		"DisplayInfo": "Lyra.cdi3.json",
+		"Expressions": [
+			{
+				"Name": "Smile",
+				"File": "Lyra.smile.exp3.json"
+			},
+			{
+				"Name": "Sad",
+				"File": "Lyra.sad.exp3.json"
+			},
+			{
+				"Name": "Angry",
+				"File": "Lyra.angry.exp3.json"
+			},
+			{
+				"Name": "Surprised",
+				"File": "Lyra.surprised.exp3.json"
+			},
+			{
+				"Name": "Shy",
+				"File": "Lyra.shy.exp3.json"
+			},
+			{
+				"Name": "Sleepy",
+				"File": "Lyra.sleepy.exp3.json"
+			},
+			{
+				"Name": "Flustered",
+				"File": "Lyra.flustered.exp3.json"
+			},
+			{
+				"Name": "Teasing",
+				"File": "Lyra.teasing.exp3.json"
+			},
+			{
+				"Name": "Smug",
+				"File": "Lyra.smug.exp3.json"
+			}
+		],
+		"Motions": {
+			"Idle": [
+				{
+					"File": "Lyra.modifier_6d3330.motion3.json"
+				}
+			],
+			"Blink": [
+				{
+					"File": "Lyra.modifier_6d3331.motion3.json"
+				}
+			],
+			"Nod": [
+				{
+					"File": "Lyra.modifier_6d3332.motion3.json"
+				}
+			],
+			"Shake": [
+				{
+					"File": "Lyra.modifier_6d3333.motion3.json"
+				}
+			],
+			"Talk": [
+				{
+					"File": "Lyra.modifier_6d3334.motion3.json"
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": [
+				"ParamMouthOpenY"
+			]
+		}
+	]
+}

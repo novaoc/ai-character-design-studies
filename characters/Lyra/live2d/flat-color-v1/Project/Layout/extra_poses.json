@@ -1,0 +1,31 @@
+[
+  {
+    "ParamMouthOpenY": 0,
+    "ParamA": 1.0
+  },
+  {
+    "ParamMouthOpenY": 0,
+    "ParamI": 1.0
+  },
+  {
+    "ParamMouthOpenY": 0,
+    "ParamU": 1.0
+  },
+  {
+    "ParamMouthOpenY": 0,
+    "ParamE": 1.0
+  },
+  {
+    "ParamMouthOpenY": 0,
+    "ParamO": 1.0
+  },
+  {
+    "ParamEyeLOpen": 0,
+    "ParamMouthOpenY": 0.72
+  },
+  {
+    "ParamEyeROpen": 0,
+    "ParamEyeLOpen": 0,
+    "ParamMouthOpenY": 0.9
+  }
+]

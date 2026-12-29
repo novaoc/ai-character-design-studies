@@ -1,6 +1,6 @@
 # AI Character Design Studies
 
-This project studies AI-assisted character design, from visual development and consistent reference sheets to animation experiments. Lyra is the principal case study. This is a collection of original artwork, Japanese-style production settei, art-direction decisions, and reusable guidance for character-design agents. It is not a distribution of production rigs or executable applications.
+This project studies AI-assisted character design, from visual development and consistent reference sheets to animation experiments. Lyra is the principal case study. This is a collection of original artwork, Japanese-style production settei, art-direction decisions, and reusable guidance for character-design agents. One approved study, [Lyra’s flat-color Live2D v1](characters/Lyra/live2d/flat-color-v1/README.md), includes the editable source art, rig and compiled model for inspection. Other production rigs and executable applications remain outside this collection.
 
 ## Lyra — start here
 
@@ -9,6 +9,7 @@ This project studies AI-assisted character design, from visual development and c
 - **[Character design and settei](characters/Lyra/README.md):** established identity, facial structure, colors, wing construction, wardrobe, and continuity rules.
 - **[Original prompts](characters/Lyra/PROMPTS.md):** the original painterly art direction and documented motion-study prompt.
 - **[Studies and lessons](STUDIES.md):** what worked, what failed, what to check, and why.
+- **[Lyra flat-color Live2D v1](characters/Lyra/live2d/flat-color-v1/README.md)** includes [the motion demo](characters/Lyra/live2d/flat-color-v1/Lyra.mp4), [sample frames](characters/Lyra/live2d/flat-color-v1/Verification/sample.png), 56 painted layers, the editable project, the compiled model and playback tests.
 - **[Live2D animation study](characters/Lyra/live2d/README.md):** the six-performance Muse vs. Lyra 17 comparison, frame-by-frame workflow, and the later approved Lyra 22 Live2D mouth correction with synchronized speech video.
 - **[Design decisions and checklist](DESIGN-DECISIONS.md):** key constraints for consistent work across views and media.
 
@@ -26,4 +27,4 @@ The [public bibliography](STUDIES.md#public-bibliography) is supplementary resea
 
 ## License
 
-The original written educational methodology and general-purpose prompts are available under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. The characters, their specific designs, illustrations and settei are **rights reserved**, not included in that license. Study the techniques and make original characters; do not copy the character assets. Third-party references retain their own rights. See the complete [license and scope](LICENSE.md).
+The original written educational methodology and general-purpose prompts are available under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**. The characters, their specific designs, illustrations, settei, models, textures and animations are **rights reserved**, not included in that license. Study the techniques and make original characters; do not copy the character assets. Third-party references retain their own rights. See the complete [license and scope](LICENSE.md).

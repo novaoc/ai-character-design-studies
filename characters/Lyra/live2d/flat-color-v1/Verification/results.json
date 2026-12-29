@@ -1,0 +1,118 @@
+{
+  "registered_against_approved": {
+    "iou": 0.8953139354221438,
+    "premultiplied_rgb_mae": 33.42396926879883
+  },
+  "psd_against_registration": {
+    "iou": 1.0,
+    "premultiplied_rgb_mae": 0.018072064965963364
+  },
+  "wing_pixel_identical_after_mirroring": true,
+  "wing_vertical_offset": 99,
+  "wing_uncovered_test_pixels": 0,
+  "wing_test_pixels": 229524,
+  "web_motion": {
+    "ArtMeshFrontHairR": {
+      "driver": "ParamLocks",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 18.797389460616106,
+      "longest_limit_s": 0.0
+    },
+    "ArtMeshWingsR2": {
+      "driver": "ParamWingLower",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 11.526981718518302,
+      "longest_limit_s": 0.0
+    },
+    "ArtMeshWingsL": {
+      "driver": "ParamWingUpper",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 12.389887236540426,
+      "longest_limit_s": 0.0
+    },
+    "ArtMeshBackHair": {
+      "driver": "ParamHairBX",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 5.101960416134673,
+      "longest_limit_s": 0.0
+    },
+    "ArtMeshFrontHair": {
+      "driver": "ParamHairFX",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 17.987826400441417,
+      "longest_limit_s": 0.0
+    },
+    "ArtMeshFrontHairL": {
+      "driver": "ParamLocks",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 17.74129047222161,
+      "longest_limit_s": 0.0
+    },
+    "ArtMeshWingsL2": {
+      "driver": "ParamWingLower",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 11.542069100242214,
+      "longest_limit_s": 0.0
+    },
+    "ArtMeshWingsR": {
+      "driver": "ParamWingUpper",
+      "frames": 240,
+      "inverted_frames": [],
+      "collapsed_frames": [],
+      "max_travel_px": 12.376026455762386,
+      "longest_limit_s": 0.0
+    }
+  },
+  "native_parameters": 58,
+  "project_reopened": true,
+  "native_meshes": 51,
+  "export": {
+    "total_dropped": 0,
+    "deformer_id_warnings": 0,
+    "total_approximated": 88,
+    "by_target": {
+      "moc3": {
+        "dropped": 0,
+        "approximated": 43,
+        "dropped_items": []
+      },
+      "vtube-studio": {
+        "dropped": 0,
+        "approximated": 44,
+        "dropped_items": []
+      },
+      "web": {
+        "dropped": 0,
+        "approximated": 0,
+        "dropped_items": []
+      },
+      "gif": {
+        "dropped": 0,
+        "approximated": 1,
+        "dropped_items": []
+      }
+    }
+  },
+  "unmatched_physics_outputs": [],
+  "vts_mappings_added": [
+    "ParamA",
+    "ParamI",
+    "ParamU",
+    "ParamE",
+    "ParamO"
+  ]
+}

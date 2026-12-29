@@ -2,6 +2,14 @@
 
 Lyra, the Dusk Swallow, is an original winged anime character. This guide records her established visual direction and the seven archived LYR-007–013 settei references. The sheets remain the source material; newer generated views and 3D work are not automatically approved.
 
+## Approved flat-color Live2D v1
+
+[Explore the model and source artwork](live2d/flat-color-v1/README.md) · [Watch the motion demo](live2d/flat-color-v1/Lyra.mp4) · [See the four wings](live2d/flat-color-v1/Wings.png)
+
+This dedicated 2D study follows its [flat-color concept and corrected separation sheet](live2d/flat-color-v1/INPUTS.md). It preserves the earlier settei and [historical motion studies](live2d/README.md) as separate references. The [repository rights terms](../../LICENSE.md) cover the published files.
+
+## Production settei
+
 | Sheet | Contents |
 | --- | --- |
 | [LYR-007](settei/LYR-007-Everyday-outfit.png) | Everyday outfit; front, profile, three-quarter and rear views; accessory and construction callouts. |

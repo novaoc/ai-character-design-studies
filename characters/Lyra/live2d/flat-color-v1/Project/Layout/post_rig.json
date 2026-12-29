@@ -1,0 +1,890 @@
+{
+  "disable_modifiers": [
+    "hair",
+    "mouth.outline",
+    "eye.see-through",
+    "brow.see-through",
+    "simulation",
+    "outfit.creature",
+    "outfit.skirt",
+    "outfit.ribbons",
+    "brow.blink",
+    "eye.emotion",
+    "eye.smile",
+    "mouth.interior-depth",
+    "eye.lid-fade"
+  ],
+  "author_axes": [
+    {
+      "summary": "HairFX",
+      "parameter": {
+        "id": "ParamHairFX",
+        "name": "HairFX",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "layer:fringe",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -1.35,
+              "pivot": [
+                0.5,
+                0.12
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:fringe",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 1.35,
+              "pivot": [
+                0.5,
+                0.12
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": "HairBX",
+      "parameter": {
+        "id": "ParamHairBX",
+        "name": "HairBX",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "layer:bob_rear",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -1.55,
+              "pivot": [
+                0.5,
+                0.24
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:bob_rear",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 1.55,
+              "pivot": [
+                0.5,
+                0.24
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": "Locks",
+      "parameter": {
+        "id": "ParamLocks",
+        "name": "Locks",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "layer:sidelock_right",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -2.25,
+              "pivot": [
+                0.5,
+                0.24
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:sidelock_right",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 2.25,
+              "pivot": [
+                0.5,
+                0.24
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:sidelock_left",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -2.25,
+              "pivot": [
+                0.5,
+                0.24
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:sidelock_left",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 2.25,
+              "pivot": [
+                0.5,
+                0.24
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": "WingUpper",
+      "parameter": {
+        "id": "ParamWingUpper",
+        "name": "WingUpper",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "layer:wing_upper_right",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -2.7,
+              "pivot": [
+                0.9,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_upper_right",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 2.7,
+              "pivot": [
+                0.9,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_upper_left",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -2.7,
+              "pivot": [
+                0.1,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_upper_left",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 2.7,
+              "pivot": [
+                0.1,
+                0.07
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": "WingLower",
+      "parameter": {
+        "id": "ParamWingLower",
+        "name": "WingLower",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "layer:wing_lower_right",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -3.15,
+              "pivot": [
+                0.9,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_lower_right",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 3.15,
+              "pivot": [
+                0.9,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_lower_left",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -3.15,
+              "pivot": [
+                0.1,
+                0.07
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_lower_left",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 3.15,
+              "pivot": [
+                0.1,
+                0.07
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": "HairFY",
+      "parameter": {
+        "id": "ParamHairFY",
+        "name": "HairFY",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "deformer:Front Hair Physics",
+          "value": -1,
+          "operations": [
+            {
+              "type": "scale",
+              "factors": [
+                1,
+                0.982
+              ],
+              "pivot": [
+                0.5,
+                0.1
+              ]
+            }
+          ]
+        },
+        {
+          "target": "deformer:Front Hair Physics",
+          "value": 1,
+          "operations": [
+            {
+              "type": "scale",
+              "factors": [
+                1,
+                1.018
+              ],
+              "pivot": [
+                0.5,
+                0.1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": "HairBY",
+      "parameter": {
+        "id": "ParamHairBY",
+        "name": "HairBY",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "deformer:Back Hair Physics",
+          "value": -1,
+          "operations": [
+            {
+              "type": "scale",
+              "factors": [
+                1,
+                0.982
+              ],
+              "pivot": [
+                0.5,
+                0.15
+              ]
+            }
+          ]
+        },
+        {
+          "target": "deformer:Back Hair Physics",
+          "value": 1,
+          "operations": [
+            {
+              "type": "scale",
+              "factors": [
+                1,
+                1.018
+              ],
+              "pivot": [
+                0.5,
+                0.15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "summary": "Wing fan",
+      "parameter": {
+        "id": "ParamWingFan",
+        "name": "Wing spread",
+        "min": -1,
+        "max": 1,
+        "default": 0
+      },
+      "shapes": [
+        {
+          "target": "layer:wing_lower_right",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -1.6,
+              "pivot": [
+                0.88,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_lower_right",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 1.6,
+              "pivot": [
+                0.88,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_lower_left",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 1.6,
+              "pivot": [
+                0.12,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_lower_left",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -1.6,
+              "pivot": [
+                0.12,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_upper_right",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -3,
+              "pivot": [
+                0.88,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_upper_right",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 3,
+              "pivot": [
+                0.88,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_upper_left",
+          "value": -1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": 3,
+              "pivot": [
+                0.12,
+                0.06
+              ]
+            }
+          ]
+        },
+        {
+          "target": "layer:wing_upper_left",
+          "value": 1,
+          "operations": [
+            {
+              "type": "rotate",
+              "degrees": -3,
+              "pivot": [
+                0.12,
+                0.06
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "physics_modifiers": [
+    {
+      "id": "PhysHairFX",
+      "name": "HairFX",
+      "layer_ids": [
+        "fringe"
+      ],
+      "inputs": [
+        {
+          "parameter": "ParamAngleX",
+          "weight": 72,
+          "type": "x"
+        },
+        {
+          "parameter": "ParamAngleZ",
+          "weight": 28,
+          "type": "angle"
+        }
+      ],
+      "outputs": [
+        {
+          "parameter": "ParamHairFX",
+          "vertex": 1,
+          "scale": 2.0
+        }
+      ],
+      "segments": [
+        {
+          "length": 11,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        }
+      ]
+    },
+    {
+      "id": "PhysHairBX",
+      "name": "HairBX",
+      "layer_ids": [
+        "bob_rear"
+      ],
+      "inputs": [
+        {
+          "parameter": "ParamAngleX",
+          "weight": 72,
+          "type": "x"
+        },
+        {
+          "parameter": "ParamAngleZ",
+          "weight": 28,
+          "type": "angle"
+        }
+      ],
+      "outputs": [
+        {
+          "parameter": "ParamHairBX",
+          "vertex": 3,
+          "scale": 1.85
+        }
+      ],
+      "segments": [
+        {
+          "length": 11,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        },
+        {
+          "length": 10,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        },
+        {
+          "length": 9,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        }
+      ]
+    },
+    {
+      "id": "PhysLocks",
+      "name": "Locks",
+      "layer_ids": [
+        "sidelock_right",
+        "sidelock_left"
+      ],
+      "inputs": [
+        {
+          "parameter": "ParamAngleX",
+          "weight": 72,
+          "type": "x"
+        },
+        {
+          "parameter": "ParamAngleZ",
+          "weight": 28,
+          "type": "angle"
+        }
+      ],
+      "outputs": [
+        {
+          "parameter": "ParamLocks",
+          "vertex": 2,
+          "scale": 2.2
+        }
+      ],
+      "segments": [
+        {
+          "length": 16,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        },
+        {
+          "length": 12,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        }
+      ]
+    },
+    {
+      "id": "PhysWingUpper",
+      "name": "WingUpper",
+      "layer_ids": [
+        "wing_upper_right",
+        "wing_upper_left"
+      ],
+      "inputs": [
+        {
+          "parameter": "ParamAngleX",
+          "weight": 72,
+          "type": "x"
+        },
+        {
+          "parameter": "ParamAngleZ",
+          "weight": 28,
+          "type": "angle"
+        }
+      ],
+      "outputs": [
+        {
+          "parameter": "ParamWingUpper",
+          "vertex": 2,
+          "scale": 2.3
+        }
+      ],
+      "segments": [
+        {
+          "length": 18,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        },
+        {
+          "length": 15,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        }
+      ]
+    },
+    {
+      "id": "PhysWingLower",
+      "name": "WingLower",
+      "layer_ids": [
+        "wing_lower_right",
+        "wing_lower_left"
+      ],
+      "inputs": [
+        {
+          "parameter": "ParamAngleX",
+          "weight": 72,
+          "type": "x"
+        },
+        {
+          "parameter": "ParamAngleZ",
+          "weight": 28,
+          "type": "angle"
+        }
+      ],
+      "outputs": [
+        {
+          "parameter": "ParamWingLower",
+          "vertex": 3,
+          "scale": 2.4
+        }
+      ],
+      "segments": [
+        {
+          "length": 20,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        },
+        {
+          "length": 17,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        },
+        {
+          "length": 12,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        }
+      ]
+    },
+    {
+      "id": "PhysHairFY",
+      "name": "HairFY",
+      "layer_ids": [
+        "fringe"
+      ],
+      "inputs": [
+        {
+          "parameter": "ParamAngleY",
+          "weight": 100,
+          "type": "angle"
+        }
+      ],
+      "outputs": [
+        {
+          "parameter": "ParamHairFY",
+          "vertex": 1,
+          "scale": 2
+        }
+      ],
+      "segments": [
+        {
+          "length": 10,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        }
+      ]
+    },
+    {
+      "id": "PhysHairBY",
+      "name": "HairBY",
+      "layer_ids": [
+        "bob_rear"
+      ],
+      "inputs": [
+        {
+          "parameter": "ParamAngleY",
+          "weight": 100,
+          "type": "angle"
+        }
+      ],
+      "outputs": [
+        {
+          "parameter": "ParamHairBY",
+          "vertex": 2,
+          "scale": 2
+        }
+      ],
+      "segments": [
+        {
+          "length": 14,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        },
+        {
+          "length": 12,
+          "mobility": 0.86,
+          "delay": 0.86,
+          "acceleration": 1.05
+        }
+      ]
+    }
+  ],
+  "vts_tracking": true,
+  "web_ui": {
+    "title": "Lyra",
+    "camera": false,
+    "sliders": {
+      "groups": {
+        "Wings": [
+          "ParamWingFan",
+          "ParamWingUpper",
+          "ParamWingLower"
+        ],
+        "Vowels": [
+          "ParamA",
+          "ParamI",
+          "ParamU",
+          "ParamE",
+          "ParamO"
+        ]
+      }
+    },
+    "toggles": []
+  },
+  "modifier_updates": {
+    "face/fitted": {
+      "strength": 0.78,
+      "tuning": {
+        "headShellTurn": 0.63
+      },
+      "values": {
+        "turn": 32,
+        "look": 76,
+        "depth": 70
+      }
+    },
+    "eye/fitted": {
+      "tuning": {
+        "gazeX": 14,
+        "gazeY": 10
+      }
+    },
+    "mouth.jaw": {
+      "values": {
+        "share": 5
+      }
+    },
+    "body/legacy": {
+      "strength": 1,
+      "tuning": {
+        "turnDegrees": 9,
+        "bodyZDegrees": 4,
+        "hipShift": 2.2,
+        "armSwingDegrees": 4,
+        "breathLift": 2.4,
+        "breathWiden": 1.6,
+        "sink": 2.2,
+        "rise": 1.2
+      }
+    }
+  },
+  "bind_to_deformer": [
+    {
+      "deformer_name": "Face Warp Deformer",
+      "layer_ids": [
+        "cheek"
+      ]
+    }
+  ],
+  "motion_scale": {
+    "clips": [
+      "Idle",
+      "Nod",
+      "Shake"
+    ],
+    "parameters": {
+      "ParamAngleX": 0.73,
+      "ParamAngleY": 0.73,
+      "ParamAngleZ": 0.73,
+      "ParamBodyAngleX": 0.7,
+      "ParamBodyAngleY": 0.7,
+      "ParamBodyAngleZ": 0.7
+    }
+  },
+  "parameter_defaults": {
+    "ParamAngleX": {
+      "min": -25,
+      "max": 25
+    },
+    "ParamAngleY": {
+      "min": -18,
+      "max": 18
+    },
+    "ParamAngleZ": {
+      "min": -15,
+      "max": 15
+    }
+  }
+}

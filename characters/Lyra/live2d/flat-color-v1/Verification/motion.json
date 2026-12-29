@@ -1,0 +1,937 @@
+{
+  "clips": {
+    "Idle": {
+      "frames": 720,
+      "range": {
+        "ParamWingLower": 0.1889,
+        "ParamWingUpper": 0.1934,
+        "ParamLocks": 0.1805,
+        "ParamHairBX": 0.1744,
+        "ParamHairFX": 0.1333,
+        "ParamAngleX": 11.6107,
+        "ParamAngleY": 8.2735,
+        "ParamAngleZ": 7.274,
+        "ParamEyeLOpen": 1.0,
+        "ParamEyeROpen": 1.0,
+        "ParamEyeBallX": 1.08,
+        "ParamEyeBallY": 0.48,
+        "ParamEyeBallForm": 0.2686,
+        "ParamBrowLY": 0.22,
+        "ParamBrowRY": 0.17,
+        "ParamBodyAngleX": 5.859,
+        "ParamBodyAngleY": 2.17,
+        "ParamBodyAngleZ": 4.185,
+        "ParamBreath": 1.0,
+        "ParamArmLSwing": 0.1034,
+        "ParamArmRSwing": 0.1034
+      }
+    },
+    "Blink": {
+      "frames": 72,
+      "range": {
+        "ParamHairBY": 0.0083,
+        "ParamWingLower": 0.0169,
+        "ParamWingUpper": 0.0053,
+        "ParamLocks": 0.0074,
+        "ParamHairBX": 0.0088,
+        "ParamEyeLOpen": 0.8833,
+        "ParamEyeROpen": 0.8954,
+        "ParamEyeBallForm": 0.2472
+      }
+    },
+    "Nod": {
+      "frames": 95,
+      "range": {
+        "ParamHairBY": 0.4257,
+        "ParamHairFY": 0.3838,
+        "ParamWingUpper": 0.0555,
+        "ParamLocks": 0.0598,
+        "ParamHairFX": 0.079,
+        "ParamAngleX": 1.5091,
+        "ParamAngleY": 13.6431,
+        "ParamAngleZ": 2.6924,
+        "ParamEyeLOpen": 0.4118,
+        "ParamEyeROpen": 0.4118,
+        "ParamEyeBallForm": 0.1568,
+        "ParamBrowLY": 0.4519,
+        "ParamBrowRY": 0.3883,
+        "ParamBodyAngleY": 2.7762,
+        "ParamArmLSwing": 0.0099,
+        "ParamArmRSwing": 0.0099
+      }
+    },
+    "Shake": {
+      "frames": 101,
+      "range": {
+        "ParamWingLower": 0.3355,
+        "ParamWingUpper": 0.8617,
+        "ParamLocks": 0.9643,
+        "ParamHairBX": 0.716,
+        "ParamHairFX": 1.0715,
+        "ParamAngleX": 19.5085,
+        "ParamAngleZ": 1.9999,
+        "ParamEyeLOpen": 0.22,
+        "ParamEyeROpen": 0.22,
+        "ParamEyeBallForm": 0.0817,
+        "ParamBodyAngleX": 3.1098,
+        "ParamArmLSwing": 0.3184,
+        "ParamArmRSwing": 0.3184
+      }
+    },
+    "Talk": {
+      "frames": 363,
+      "range": {
+        "ParamWingUpper": 0.0074,
+        "ParamHairBX": 0.0159,
+        "ParamAngleY": 3.0,
+        "ParamBrowLY": 0.25,
+        "ParamBrowRY": 0.25,
+        "ParamMouthForm": 0.3,
+        "ParamMouthOpenY": 0.7178,
+        "ParamA": 0.956,
+        "ParamI": 0.5871,
+        "ParamU": 0.5498,
+        "ParamE": 0.7746,
+        "ParamO": 0.8157
+      }
+    }
+  },
+  "travel_px": {
+    "EyeBallLX": {
+      "IridesL": [
+        11.231,
+        -0.0
+      ],
+      "IridesR": [
+        0.0,
+        0.0
+      ],
+      "Nose": [
+        0.0,
+        0.0
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        0.0,
+        0.0
+      ],
+      "WingsR2": [
+        0.0,
+        0.0
+      ],
+      "WingsL": [
+        0.0,
+        0.0
+      ],
+      "WingsL2": [
+        0.0,
+        0.0
+      ],
+      "FrontHair": [
+        0.0,
+        0.0
+      ],
+      "BackHair": [
+        0.0,
+        0.0
+      ]
+    },
+    "EyeBallLY": {
+      "IridesL": [
+        0.0,
+        -8.026
+      ],
+      "IridesR": [
+        0.0,
+        0.0
+      ],
+      "Nose": [
+        0.0,
+        0.0
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        0.0,
+        0.0
+      ],
+      "WingsR2": [
+        0.0,
+        0.0
+      ],
+      "WingsL": [
+        0.0,
+        0.0
+      ],
+      "WingsL2": [
+        0.0,
+        0.0
+      ],
+      "FrontHair": [
+        0.0,
+        0.0
+      ],
+      "BackHair": [
+        0.0,
+        0.0
+      ]
+    },
+    "EyeBallRX": {
+      "IridesL": [
+        0.0,
+        0.0
+      ],
+      "IridesR": [
+        11.232,
+        0.0
+      ],
+      "Nose": [
+        0.0,
+        0.0
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        0.0,
+        0.0
+      ],
+      "WingsR2": [
+        0.0,
+        0.0
+      ],
+      "WingsL": [
+        0.0,
+        0.0
+      ],
+      "WingsL2": [
+        0.0,
+        0.0
+      ],
+      "FrontHair": [
+        0.0,
+        0.0
+      ],
+      "BackHair": [
+        0.0,
+        0.0
+      ]
+    },
+    "EyeBallRY": {
+      "IridesL": [
+        0.0,
+        0.0
+      ],
+      "IridesR": [
+        0.0,
+        -8.026
+      ],
+      "Nose": [
+        0.0,
+        0.0
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        0.0,
+        0.0
+      ],
+      "WingsR2": [
+        0.0,
+        0.0
+      ],
+      "WingsL": [
+        0.0,
+        0.0
+      ],
+      "WingsL2": [
+        0.0,
+        0.0
+      ],
+      "FrontHair": [
+        0.0,
+        0.0
+      ],
+      "BackHair": [
+        0.0,
+        0.0
+      ]
+    },
+    "EyeBallX": {
+      "IridesL": [
+        11.231,
+        -0.0
+      ],
+      "IridesR": [
+        11.232,
+        0.0
+      ],
+      "Nose": [
+        0.0,
+        0.0
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        0.0,
+        0.0
+      ],
+      "WingsR2": [
+        0.0,
+        0.0
+      ],
+      "WingsL": [
+        0.0,
+        0.0
+      ],
+      "WingsL2": [
+        0.0,
+        0.0
+      ],
+      "FrontHair": [
+        0.0,
+        0.0
+      ],
+      "BackHair": [
+        0.0,
+        0.0
+      ]
+    },
+    "EyeBallY": {
+      "IridesL": [
+        0.0,
+        -8.026
+      ],
+      "IridesR": [
+        0.0,
+        -8.026
+      ],
+      "Nose": [
+        0.0,
+        0.0
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        0.0,
+        0.0
+      ],
+      "WingsR2": [
+        0.0,
+        0.0
+      ],
+      "WingsL": [
+        0.0,
+        0.0
+      ],
+      "WingsL2": [
+        0.0,
+        0.0
+      ],
+      "FrontHair": [
+        0.0,
+        0.0
+      ],
+      "BackHair": [
+        0.0,
+        0.0
+      ]
+    },
+    "AngleX": {
+      "IridesL": [
+        29.603,
+        0.171
+      ],
+      "IridesR": [
+        29.693,
+        -0.169
+      ],
+      "Nose": [
+        46.91,
+        -0.001
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        13.611,
+        5.768
+      ],
+      "WingsR2": [
+        -6.44,
+        -2.893
+      ],
+      "WingsL": [
+        13.446,
+        -5.95
+      ],
+      "WingsL2": [
+        -6.498,
+        2.711
+      ],
+      "FrontHair": [
+        25.08,
+        -0.02
+      ],
+      "BackHair": [
+        0.236,
+        0.23
+      ]
+    },
+    "AngleY": {
+      "IridesL": [
+        1.776,
+        -20.222
+      ],
+      "IridesR": [
+        -0.921,
+        -19.626
+      ],
+      "Nose": [
+        0.0,
+        -26.707
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        2.562,
+        1.172
+      ],
+      "WingsR2": [
+        -11.318,
+        -4.746
+      ],
+      "WingsL": [
+        2.603,
+        -1.065
+      ],
+      "WingsL2": [
+        -11.139,
+        4.979
+      ],
+      "FrontHair": [
+        -0.125,
+        -16.858
+      ],
+      "BackHair": [
+        1.127,
+        3.7
+      ]
+    },
+    "AngleZ": {
+      "IridesL": [
+        25.036,
+        17.724
+      ],
+      "IridesR": [
+        25.095,
+        -17.668
+      ],
+      "Nose": [
+        11.251,
+        -0.185
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        1.511,
+        0.619
+      ],
+      "WingsR2": [
+        4.89,
+        2.049
+      ],
+      "WingsL": [
+        1.475,
+        -0.674
+      ],
+      "WingsL2": [
+        4.811,
+        -2.153
+      ],
+      "FrontHair": [
+        61.201,
+        0.142
+      ],
+      "BackHair": [
+        41.92,
+        -7.371
+      ]
+    },
+    "BodyAngleX": {
+      "IridesL": [
+        43.546,
+        -2.569
+      ],
+      "IridesR": [
+        43.537,
+        2.587
+      ],
+      "Nose": [
+        45.554,
+        0.04
+      ],
+      "Topwear": [
+        47.463,
+        -0.001
+      ],
+      "WingsR": [
+        33.25,
+        2.755
+      ],
+      "WingsR2": [
+        33.818,
+        2.685
+      ],
+      "WingsL": [
+        33.284,
+        -2.694
+      ],
+      "WingsL2": [
+        33.878,
+        -2.56
+      ],
+      "FrontHair": [
+        38.202,
+        0.021
+      ],
+      "BackHair": [
+        41.435,
+        1.095
+      ]
+    },
+    "BodyAngleY": {
+      "IridesL": [
+        -0.018,
+        -35.38
+      ],
+      "IridesR": [
+        -0.018,
+        -35.41
+      ],
+      "Nose": [
+        -0.029,
+        -35.395
+      ],
+      "Topwear": [
+        -0.026,
+        -30.557
+      ],
+      "WingsR": [
+        0.419,
+        -25.647
+      ],
+      "WingsR2": [
+        -0.29,
+        -25.401
+      ],
+      "WingsL": [
+        -0.379,
+        -25.663
+      ],
+      "WingsL2": [
+        -0.353,
+        -25.122
+      ],
+      "FrontHair": [
+        0.012,
+        -35.395
+      ],
+      "BackHair": [
+        0.046,
+        -35.395
+      ]
+    },
+    "BodyAngleZ": {
+      "IridesL": [
+        47.049,
+        3.484
+      ],
+      "IridesR": [
+        47.06,
+        -3.473
+      ],
+      "Nose": [
+        44.339,
+        -0.036
+      ],
+      "Topwear": [
+        20.237,
+        0.0
+      ],
+      "WingsR": [
+        1.469,
+        -0.021
+      ],
+      "WingsR2": [
+        0.0,
+        0.0
+      ],
+      "WingsL": [
+        1.477,
+        0.023
+      ],
+      "WingsL2": [
+        0.0,
+        0.0
+      ],
+      "FrontHair": [
+        54.207,
+        0.003
+      ],
+      "BackHair": [
+        50.309,
+        -1.415
+      ]
+    },
+    "WingFan": {
+      "IridesL": [
+        0.0,
+        0.0
+      ],
+      "IridesR": [
+        0.0,
+        0.0
+      ],
+      "Nose": [
+        0.0,
+        0.0
+      ],
+      "Topwear": [
+        0.0,
+        0.0
+      ],
+      "WingsR": [
+        -36.106,
+        -14.47
+      ],
+      "WingsR2": [
+        -19.263,
+        -7.72
+      ],
+      "WingsL": [
+        35.889,
+        -14.531
+      ],
+      "WingsL2": [
+        19.147,
+        -7.752
+      ],
+      "FrontHair": [
+        0.0,
+        0.0
+      ],
+      "BackHair": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "concurrent": [
+    {
+      "ParamMouthOpenY": 0.9,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.0
+    },
+    {
+      "ParamMouthOpenY": 0.88807,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.02939
+    },
+    {
+      "ParamMouthOpenY": 0.85311,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.05869
+    },
+    {
+      "ParamMouthOpenY": 0.79749,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.08778
+    },
+    {
+      "ParamMouthOpenY": 0.725,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.11656
+    },
+    {
+      "ParamMouthOpenY": 0.64059,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.14495
+    },
+    {
+      "ParamMouthOpenY": 0.55,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.17283
+    },
+    {
+      "ParamMouthOpenY": 0.45941,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.20011
+    },
+    {
+      "ParamMouthOpenY": 0.375,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.22671
+    },
+    {
+      "ParamMouthOpenY": 0.30251,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.25251
+    },
+    {
+      "ParamMouthOpenY": 0.24689,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.27745
+    },
+    {
+      "ParamMouthOpenY": 0.21193,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.30142
+    },
+    {
+      "ParamMouthOpenY": 0.2,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.32435
+    },
+    {
+      "ParamMouthOpenY": 0.21193,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.34616
+    },
+    {
+      "ParamMouthOpenY": 0.24689,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.36677
+    },
+    {
+      "ParamMouthOpenY": 0.30251,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.38612
+    },
+    {
+      "ParamMouthOpenY": 0.375,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.40413
+    },
+    {
+      "ParamMouthOpenY": 0.45941,
+      "ParamEyeLOpen": 0.875,
+      "ParamEyeROpen": 0.875,
+      "ParamEyeBallX": 0.42074
+    },
+    {
+      "ParamMouthOpenY": 0.55,
+      "ParamEyeLOpen": 0.75,
+      "ParamEyeROpen": 0.75,
+      "ParamEyeBallX": 0.43589
+    },
+    {
+      "ParamMouthOpenY": 0.64059,
+      "ParamEyeLOpen": 0.625,
+      "ParamEyeROpen": 0.625,
+      "ParamEyeBallX": 0.44954
+    },
+    {
+      "ParamMouthOpenY": 0.725,
+      "ParamEyeLOpen": 0.5,
+      "ParamEyeROpen": 0.5,
+      "ParamEyeBallX": 0.46163
+    },
+    {
+      "ParamMouthOpenY": 0.79749,
+      "ParamEyeLOpen": 0.375,
+      "ParamEyeROpen": 0.375,
+      "ParamEyeBallX": 0.47212
+    },
+    {
+      "ParamMouthOpenY": 0.85311,
+      "ParamEyeLOpen": 0.25,
+      "ParamEyeROpen": 0.25,
+      "ParamEyeBallX": 0.48098
+    },
+    {
+      "ParamMouthOpenY": 0.88807,
+      "ParamEyeLOpen": 0.125,
+      "ParamEyeROpen": 0.125,
+      "ParamEyeBallX": 0.48818
+    },
+    {
+      "ParamMouthOpenY": 0.9,
+      "ParamEyeLOpen": 0.0,
+      "ParamEyeROpen": 0.0,
+      "ParamEyeBallX": 0.49369
+    },
+    {
+      "ParamMouthOpenY": 0.88807,
+      "ParamEyeLOpen": 0.125,
+      "ParamEyeROpen": 0.125,
+      "ParamEyeBallX": 0.49749
+    },
+    {
+      "ParamMouthOpenY": 0.85311,
+      "ParamEyeLOpen": 0.25,
+      "ParamEyeROpen": 0.25,
+      "ParamEyeBallX": 0.49957
+    },
+    {
+      "ParamMouthOpenY": 0.79749,
+      "ParamEyeLOpen": 0.375,
+      "ParamEyeROpen": 0.375,
+      "ParamEyeBallX": 0.49992
+    },
+    {
+      "ParamMouthOpenY": 0.725,
+      "ParamEyeLOpen": 0.5,
+      "ParamEyeROpen": 0.5,
+      "ParamEyeBallX": 0.49855
+    },
+    {
+      "ParamMouthOpenY": 0.64059,
+      "ParamEyeLOpen": 0.625,
+      "ParamEyeROpen": 0.625,
+      "ParamEyeBallX": 0.49544
+    },
+    {
+      "ParamMouthOpenY": 0.55,
+      "ParamEyeLOpen": 0.75,
+      "ParamEyeROpen": 0.75,
+      "ParamEyeBallX": 0.49063
+    },
+    {
+      "ParamMouthOpenY": 0.45941,
+      "ParamEyeLOpen": 0.875,
+      "ParamEyeROpen": 0.875,
+      "ParamEyeBallX": 0.48412
+    },
+    {
+      "ParamMouthOpenY": 0.375,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.47593
+    },
+    {
+      "ParamMouthOpenY": 0.30251,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.46609
+    },
+    {
+      "ParamMouthOpenY": 0.24689,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.45465
+    },
+    {
+      "ParamMouthOpenY": 0.21193,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.44163
+    },
+    {
+      "ParamMouthOpenY": 0.2,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.42708
+    },
+    {
+      "ParamMouthOpenY": 0.21193,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.41106
+    },
+    {
+      "ParamMouthOpenY": 0.24689,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.39361
+    },
+    {
+      "ParamMouthOpenY": 0.30251,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.37481
+    },
+    {
+      "ParamMouthOpenY": 0.375,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.3547
+    },
+    {
+      "ParamMouthOpenY": 0.45941,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.33337
+    },
+    {
+      "ParamMouthOpenY": 0.55,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.31089
+    },
+    {
+      "ParamMouthOpenY": 0.64059,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.28733
+    },
+    {
+      "ParamMouthOpenY": 0.725,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.26277
+    },
+    {
+      "ParamMouthOpenY": 0.79749,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.23731
+    },
+    {
+      "ParamMouthOpenY": 0.85311,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.21103
+    },
+    {
+      "ParamMouthOpenY": 0.88807,
+      "ParamEyeLOpen": 1.0,
+      "ParamEyeROpen": 1.0,
+      "ParamEyeBallX": 0.18401
+    }
+  ]
+}

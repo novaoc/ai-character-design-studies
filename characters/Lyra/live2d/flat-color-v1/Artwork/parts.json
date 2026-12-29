@@ -1,0 +1,359 @@
+{
+  "name": "Lyra",
+  "reference": "approved.png",
+  "layers": [
+    {
+      "id": "wing_lower_right",
+      "file": "PNG/01_wing_lower_right.png",
+      "tags": [
+        "wings",
+        "right"
+      ]
+    },
+    {
+      "id": "wing_lower_left",
+      "file": "PNG/02_wing_lower_left.png",
+      "tags": [
+        "wings",
+        "left"
+      ]
+    },
+    {
+      "id": "wing_upper_right",
+      "file": "PNG/03_wing_upper_right.png",
+      "tags": [
+        "wings",
+        "right"
+      ]
+    },
+    {
+      "id": "wing_upper_left",
+      "file": "PNG/04_wing_upper_left.png",
+      "tags": [
+        "wings",
+        "left"
+      ]
+    },
+    {
+      "id": "jacket_back_panel",
+      "file": "PNG/05_jacket_back_panel.png",
+      "tags": [
+        "top"
+      ]
+    },
+    {
+      "id": "rim_right",
+      "file": "PNG/06_rim_right.png",
+      "tags": [
+        "foot",
+        "right"
+      ]
+    },
+    {
+      "id": "leg_right",
+      "file": "PNG/07_leg_right.png",
+      "tags": [
+        "leg",
+        "right"
+      ]
+    },
+    {
+      "id": "boot_right",
+      "file": "PNG/08_boot_right.png",
+      "tags": [
+        "foot",
+        "right"
+      ]
+    },
+    {
+      "id": "rim_left",
+      "file": "PNG/09_rim_left.png",
+      "tags": [
+        "foot",
+        "left"
+      ]
+    },
+    {
+      "id": "leg_left",
+      "file": "PNG/10_leg_left.png",
+      "tags": [
+        "leg",
+        "left"
+      ]
+    },
+    {
+      "id": "boot_left",
+      "file": "PNG/11_boot_left.png",
+      "tags": [
+        "foot",
+        "left"
+      ]
+    },
+    {
+      "id": "pleated_skirt",
+      "file": "PNG/12_pleated_skirt.png",
+      "tags": [
+        "bottom"
+      ]
+    },
+    {
+      "id": "bob_rear",
+      "file": "PNG/13_bob_rear.png",
+      "tags": [
+        "hair",
+        "back"
+      ]
+    },
+    {
+      "id": "hooded_jacket",
+      "file": "PNG/14_hooded_jacket.png",
+      "tags": [
+        "top"
+      ]
+    },
+    {
+      "id": "neck",
+      "file": "PNG/15_neck.png",
+      "tags": [
+        "neck"
+      ]
+    },
+    {
+      "id": "rib_collar",
+      "file": "PNG/16_rib_collar.png",
+      "tags": [
+        "neck",
+        "accessory"
+      ]
+    },
+    {
+      "id": "waist_right",
+      "file": "PNG/17_waist_right.png",
+      "tags": [
+        "bottom",
+        "right"
+      ]
+    },
+    {
+      "id": "waist_left",
+      "file": "PNG/18_waist_left.png",
+      "tags": [
+        "bottom",
+        "left"
+      ]
+    },
+    {
+      "id": "hand_right",
+      "file": "PNG/19_hand_right.png",
+      "tags": [
+        "arm",
+        "right"
+      ]
+    },
+    {
+      "id": "sleeve_right",
+      "file": "PNG/20_sleeve_right.png",
+      "tags": [
+        "arm",
+        "right"
+      ]
+    },
+    {
+      "id": "hand_left",
+      "file": "PNG/21_hand_left.png",
+      "tags": [
+        "arm",
+        "left"
+      ]
+    },
+    {
+      "id": "sleeve_left",
+      "file": "PNG/22_sleeve_left.png",
+      "tags": [
+        "arm",
+        "left"
+      ]
+    },
+    {
+      "id": "ear_right",
+      "file": "PNG/23_ear_right.png",
+      "tags": [
+        "ear",
+        "right"
+      ]
+    },
+    {
+      "id": "ear_left",
+      "file": "PNG/24_ear_left.png",
+      "tags": [
+        "ear",
+        "left"
+      ]
+    },
+    {
+      "id": "face",
+      "file": "PNG/25_face.png",
+      "tags": [
+        "face"
+      ]
+    },
+    {
+      "id": "nose",
+      "file": "PNG/26_nose.png",
+      "tags": [
+        "nose"
+      ]
+    },
+    {
+      "id": "mouth_rest",
+      "file": "PNG/27_mouth_rest.png",
+      "tags": [
+        "mouth",
+        "closed"
+      ]
+    },
+    {
+      "id": "sclera_right",
+      "file": "PNG/39_sclera_right.png",
+      "tags": [
+        "eye",
+        "white",
+        "right"
+      ]
+    },
+    {
+      "id": "iris_right",
+      "file": "NeutralMasks/iris_right.png",
+      "tags": [
+        "eye",
+        "iris",
+        "right"
+      ]
+    },
+    {
+      "id": "sclera_left",
+      "file": "PNG/41_sclera_left.png",
+      "tags": [
+        "eye",
+        "white",
+        "left"
+      ]
+    },
+    {
+      "id": "iris_left",
+      "file": "NeutralMasks/iris_left.png",
+      "tags": [
+        "eye",
+        "iris",
+        "left"
+      ]
+    },
+    {
+      "id": "lash_lower_right",
+      "file": "PNG/43_lash_lower_right.png",
+      "tags": [
+        "eye",
+        "lash",
+        "lower",
+        "right"
+      ]
+    },
+    {
+      "id": "lash_lower_left",
+      "file": "PNG/44_lash_lower_left.png",
+      "tags": [
+        "eye",
+        "lash",
+        "lower",
+        "left"
+      ]
+    },
+    {
+      "id": "crease_right",
+      "file": "PNG/45_crease_right.png",
+      "tags": [
+        "eye",
+        "lash",
+        "lid",
+        "right"
+      ]
+    },
+    {
+      "id": "crease_left",
+      "file": "PNG/46_crease_left.png",
+      "tags": [
+        "eye",
+        "lash",
+        "lid",
+        "left"
+      ]
+    },
+    {
+      "id": "fringe",
+      "file": "PNG/47_fringe.png",
+      "tags": [
+        "hair",
+        "front"
+      ]
+    },
+    {
+      "id": "sidelock_right",
+      "file": "PNG/48_sidelock_right.png",
+      "tags": [
+        "hair",
+        "front",
+        "right"
+      ]
+    },
+    {
+      "id": "sidelock_left",
+      "file": "PNG/49_sidelock_left.png",
+      "tags": [
+        "hair",
+        "front",
+        "left"
+      ]
+    },
+    {
+      "id": "lash_upper_right",
+      "file": "PNG/50_lash_upper_right.png",
+      "tags": [
+        "eye",
+        "lash",
+        "right"
+      ]
+    },
+    {
+      "id": "brow_right",
+      "file": "PNG/51_brow_right.png",
+      "tags": [
+        "brow",
+        "right"
+      ]
+    },
+    {
+      "id": "lash_upper_left",
+      "file": "PNG/53_lash_upper_left.png",
+      "tags": [
+        "eye",
+        "lash",
+        "left"
+      ]
+    },
+    {
+      "id": "brow_left",
+      "file": "PNG/54_brow_left.png",
+      "tags": [
+        "brow",
+        "left"
+      ]
+    },
+    {
+      "id": "feather_pin",
+      "file": "PNG/56_feather_pin.png",
+      "tags": [
+        "headwear"
+      ]
+    }
+  ]
+}

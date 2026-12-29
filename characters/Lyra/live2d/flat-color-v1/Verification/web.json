@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "expressions": [
+    "",
+    "smile",
+    "sad",
+    "angry",
+    "surprised",
+    "shy",
+    "sleepy",
+    "flustered",
+    "teasing",
+    "smug"
+  ],
+  "toggles": [],
+  "activeToggles": [],
+  "missingToggles": [],
+  "sliders": [
+    {
+      "id": "ParamWingFan",
+      "requested": 0.68,
+      "actual": 0.6800000071525574,
+      "ok": true
+    },
+    {
+      "id": "ParamAngleX",
+      "requested": 16,
+      "actual": 16,
+      "ok": true
+    },
+    {
+      "id": "ParamMouthOpenY",
+      "requested": 0.71,
+      "actual": 0.7099999785423279,
+      "ok": true
+    },
+    {
+      "id": "ParamEyeLOpen",
+      "requested": 0,
+      "actual": 0,
+      "ok": true
+    }
+  ],
+  "missingSliders": [],
+  "errorText": "",
+  "errors": []
+}
